@@ -1,0 +1,26 @@
+{
+  "name": "agam-journey-task-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AGAM Journey Task Tracker — real-estate client journey, task, document and deadline operations.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "preview:file": "npm run build && node scripts/build-single-file.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.18.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.1.0"
+  }
+}
